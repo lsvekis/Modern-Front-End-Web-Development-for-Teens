@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz Game (Starter) — Modern Front-End for Teens</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="site-title">Quiz Game</h1>
+    <p class="site-subtitle">Build this step-by-step using HTML, CSS, JavaScript, and Vibe Learning.</p>
+  </header>
+
+  <main class="app" aria-live="polite">
+    <section class="card">
+      <div class="top-row">
+        <h2 id="questionTitle" class="question-title">Question will appear here</h2>
+        <p id="progress" class="progress">0 of 0</p>
+      </div>
+
+      <p id="status" class="status" role="status"></p>
+
+      <div id="choices" class="choices" aria-label="Answer choices">
+        <!-- Buttons are created by JavaScript -->
+      </div>
+
+      <div class="actions">
+        <button id="restartBtn" class="btn secondary" type="button">Restart</button>
+      </div>
+
+      <details class="vibe-ai">
+        <summary>Vibe Learning AI Prompts (Use as a coach)</summary>
+        <ul>
+          <li><strong>Concept:</strong> Explain quiz state (current question + score) using a video game analogy.</li>
+          <li><strong>Debug:</strong> Ask me questions to help me find why my buttons aren’t showing.</li>
+          <li><strong>Refactor:</strong> Suggest clearer function names without changing behavior.</li>
+          <li><strong>UX:</strong> What feedback should show after a correct/incorrect answer?</li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Student Exercises</h2>
+      <ol class="exercise-list">
+        <li>Add 3–5 questions to the quiz data.</li>
+        <li>Show feedback: “Correct!” or “Try again!”</li>
+        <li>Add a score display at the end.</li>
+        <li>Disable choice buttons after selecting an answer.</li>
+        <li>Make the layout stack nicely on phones (media query).</li>
+      </ol>
+      <p class="hint">Tip: Search in <code>js/script.js</code> for <code>TODO:</code> markers.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built with ❤️ for learning. — Laurence “Lars” Svekis</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
